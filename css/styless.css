@@ -1,0 +1,24 @@
+*{
+    border: 0;
+    box-sizing: border-box;
+}
+
+
+.contenedor {
+    position: relative; 
+    width: 400px; 
+    margin: 50px;
+}
+
+.gato {
+    width: 400px;
+    position: relative;
+    top: 30px; 
+}
+
+.gorrito {
+    width: 130px; 
+    position: absolute;
+    top: -30px; 
+    left: 110px; 
+}
